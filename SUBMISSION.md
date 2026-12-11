@@ -30,8 +30,8 @@ candidates, Risk Desk sizes positions, Pulse reports what the whole long
 tail did today.
 
 Links to fill at submit time:
-- GitHub repo: to create
-- Demo video: to record, under 3 minutes
+- GitHub repo: https://github.com/commandku/long-tail-pulse
+- Demo video: https://x.com/0xGracetyn/status/2131513900017537051
 - Screenshots: docs folder, 2 to 4 images
 
 Media outputs added: thread.txt ready to post, docs/pulse_card.png share

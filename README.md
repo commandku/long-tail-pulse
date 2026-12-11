@@ -25,6 +25,8 @@ From a real run on 2026-12-12 with CoinGecko onchain data:
 - 24 pools under a day old
 - Hottest pool traded 226 times its own liquidity
 
+Demo video: https://x.com/0xGracetyn/status/2131513900017537051
+
 ## How it works
 
 1. Fetch trending Solana pools and new Solana pools from the CoinGecko API.
