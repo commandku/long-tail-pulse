@@ -1,0 +1,33 @@
+LONG TAIL PULSE, Solana long tail tokens, last 24 hours
+Data by CoinGecko API, generated 2026-12-11T22:10 UTC
+
+The pulse: buyers in control.
+39 tokens watched. $37.85M traded in 24 hours against $5.25M of liquidity. Median pool holds $4.1K.
+Buyers made 56% of 810758 trades. 23 of 39 tokens are green on the day. About 93218 trader seats were active across these pools.
+The top 3 tokens took 61% of all volume, so the action was concentrated in a few names.
+
+Where the money went:
+  Punch: $14.03M volume, $355.0K liquidity, +507.5% on the day, buyers 58% of trades.
+  MOONCAT: $4.86M volume, $40.0K liquidity, +286.5% on the day, buyers 56% of trades.
+  CALYPSO: $4.10M volume, $96.3K liquidity, +2359.9% on the day, buyers 54% of trades.
+  パンチ: $2.51M volume, $14.4K liquidity, +62.6% on the day, buyers 56% of trades.
+  TWO: $1.98M volume, $83.0K liquidity, -5.4% on the day, buyers 53% of trades.
+
+Biggest movers:
+  CALYPSO +2359.9% in 24h, -29.3% in the last hour.
+  Punch +507.5% in 24h, -2.6% in the last hour.
+  MOONCAT +286.5% in 24h, -9.5% in the last hour.
+  GNB -76.4% in 24h, -76.4% in the last hour.
+  BITPE -98.4% in 24h, -56.7% in the last hour.
+
+Hottest pools, volume against liquidity:
+  BITPE traded 226.3 times its liquidity. That is a frenzy, thin ice.
+  パンチ traded 174.1 times its liquidity. That is a frenzy, thin ice.
+  MOONCAT traded 121.4 times its liquidity. That is a frenzy, thin ice.
+
+Fresh blood: 24 pools are under a day old.
+  PSP is 0.0 hours old on pump-fun, $414 liquidity, $8 traded already.
+  ULTRA is 0.0 hours old on pump-fun, $1.3K liquidity, $55 traded already.
+  INVESTOR is 0.0 hours old on pump-fun, $450 liquidity, $23 traded already.
+
+Read only report. Not financial advice. Verify every mint on Solscan.

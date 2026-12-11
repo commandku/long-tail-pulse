@@ -1,0 +1,9 @@
+1/5 Solana long tail pulse, last 24 hours. Buyers in control. $37.85M traded across 39 tokens, against $5.25M of liquidity. Data by CoinGecko API.
+
+2/5 Buyers made 56% of trades and 23 of 39 tokens are green. But the top 3 tokens took 61% of all volume. The action is concentrated, not broad.
+
+3/5 Where the money went: Punch led with $14.03M of volume. Median pool holds only $4.1K. That is how thin the long tail really is.
+
+4/5 Thin ice check: BITPE traded 226 times its own liquidity. And 24 pools are under a day old. Fresh blood keeps launching, most of it on very little liquidity.
+
+5/5 Long Tail Pulse writes this report itself from CoinGecko onchain data. Read only, not financial advice. Verify every mint on Solscan.
